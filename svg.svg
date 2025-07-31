@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="1024" height="768"
+     viewBox="0 0 1024 768">
+    <rect style="fill:#ffffff" width="1024" height="768" x="1" y="1"/>
+    <line style="stroke:#000000;stroke-width:3" x1="1" y1="100" x2="1024" y2="100"/>
+    <text style="font-size:40px;font-family:sans-serif" x="20" y="70" id="date" xmlns="http://www.w3.org/2000/svg">
+        30.09.2024
+    </text>
+    <text style="font-size:40px;font-family:sans-serif;text-anchor:end" x="1004" y="70"
+          xmlns="http://www.w3.org/2000/svg">Famille
+    </text>
+    <line style="stroke:#000000;stroke-width:1" x1="79" y1="140" x2="1004" y2="140"/>
+    <line style="stroke:#000000;stroke-width:1" x1="79" y1="115" x2="79" y2="694"/>
+    <line style="stroke:#000000;stroke-width:1" x1="264" y1="115" x2="264" y2="694"/>
+    <line style="stroke:#000000;stroke-width:1" x1="449" y1="115" x2="449" y2="694"/>
+    <line style="stroke:#000000;stroke-width:1" x1="634" y1="115" x2="634" y2="694"/>
+    <line style="stroke:#000000;stroke-width:1" x1="819" y1="115" x2="819" y2="694"/>
+    <line style="stroke:#000000;stroke-width:1" x1="1004" y1="115" x2="1004" y2="694"/>
+    <rect style="fill:#000000;stroke:#000000;stroke-width:1" x="79" y="105" width="185" height="35"/>
+    <text x="171" y="130" style="font-size:25px;font-family:sans-serif;font-weight:bold;fill:#FFFFFF;text-anchor:middle"
+          xmlns="http://www.w3.org/2000/svg">lun. 30.09
+    </text>
+    <text x="356" y="130" style="font-size:25px;font-family:sans-serif;text-anchor:middle"
+          xmlns="http://www.w3.org/2000/svg">mar. 01.10
+    </text>
+    <text x="541" y="130" style="font-size:25px;font-family:sans-serif;text-anchor:middle"
+          xmlns="http://www.w3.org/2000/svg">mer. 02.10
+    </text>
+    <text x="726" y="130" style="font-size:25px;font-family:sans-serif;text-anchor:middle"
+          xmlns="http://www.w3.org/2000/svg">jeu. 03.10
+    </text>
+    <text x="911" y="130" style="font-size:25px;font-family:sans-serif;text-anchor:middle"
+          xmlns="http://www.w3.org/2000/svg">ven. 04.10
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="167" x2="1004" y2="167"/>
+    <text x="65" y="173" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">07:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="210" x2="1004" y2="210"/>
+    <text x="65" y="216" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">08:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="253" x2="1004" y2="253"/>
+    <text x="65" y="259" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">09:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="296" x2="1004" y2="296"/>
+    <text x="65" y="302" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">10:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="339" x2="1004" y2="339"/>
+    <text x="65" y="345" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">11:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="382" x2="1004" y2="382"/>
+    <text x="65" y="388" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">12:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="425" x2="1004" y2="425"/>
+    <text x="65" y="431" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">13:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="468" x2="1004" y2="468"/>
+    <text x="65" y="474" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">14:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="511" x2="1004" y2="511"/>
+    <text x="65" y="517" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">15:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="554" x2="1004" y2="554"/>
+    <text x="65" y="560" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">16:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="597" x2="1004" y2="597"/>
+    <text x="65" y="603" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">17:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="640" x2="1004" y2="640"/>
+    <text x="65" y="646" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">18:00
+    </text>
+    <line style="stroke:#000000;stroke-width:1;stroke-dasharray:5,5" x1="71" y1="683" x2="1004" y2="683"/>
+    <text x="65" y="689" style="font-size:20px;font-family:sans-serif;text-anchor:end"
+          xmlns="http://www.w3.org/2000/svg">19:00
+    </text>
+    <rect style="fill:#000000;stroke:#000000;stroke-width:1" x="274" y="188" width="165" height="430"/>
+    <text x="279" y="210" style="font-size:20px;font-family:sans-serif;font-weight:bold;fill:#FFFFFF"
+          xmlns="http://www.w3.org/2000/svg">
+        <tspan y="210">
+            Max - Cr&#232;che
+        </tspan>
+    </text>
+    <rect style="fill:#000000;stroke:#000000;stroke-width:1" x="274" y="253" width="165" height="172"/>
+    <text x="279" y="275" style="font-size:20px;font-family:sans-serif;font-weight:bold;fill:#FFFFFF"
+          xmlns="http://www.w3.org/2000/svg">
+        <tspan x="279" y="275">
+            Lorem Ipsum is
+        </tspan>
+        <tspan x="279" y="300">
+            simply dummy t
+        </tspan>
+        <tspan x="279" y="325">
+            ext of the printin
+        </tspan>
+        <tspan x="279" y="350">
+            g and typesettin
+        </tspan>
+        <tspan x="279" y="375">
+            g industry.
+        </tspan>
+    </text>
+    <rect style="fill:#000000;stroke:#000000;stroke-width:1" x="459" y="296" width="165" height="54"/>
+    <text x="464" y="318" style="font-size:20px;font-family:sans-serif;font-weight:bold;fill:#FFFFFF"
+          xmlns="http://www.w3.org/2000/svg">M&amp;M’s - Gym
+    </text>
+    <rect style="fill:#000000;stroke:#000000;stroke-width:1" x="644" y="253" width="165" height="43"/>
+    <text x="649" y="275" style="font-size:20px;font-family:sans-serif;font-weight:bold;fill:#FFFFFF"
+          xmlns="http://www.w3.org/2000/svg">L&#233;gumes
+    </text>
+    <rect style="fill:#000000;stroke:#000000;stroke-width:1" x="829" y="167" width="165" height="430"/>
+    <text x="834" y="189" style="font-size:20px;font-family:sans-serif;font-weight:bold;fill:#FFFFFF"
+          xmlns="http://www.w3.org/2000/svg">M&amp;M’s - M...
+    </text>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="0" y1="710" x2="1024"
+          y2="710"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="240" y1="710" x2="240"
+          y2="768"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="376" y1="710" x2="376"
+          y2="768"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="512" y1="710" x2="512"
+          y2="768"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="648" y1="710" x2="648"
+          y2="768"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="785" y1="710" x2="785"
+          y2="768"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="1" y1="710" x2="1" y2="768"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#000000;stroke-width:3" x1="1023" y1="710" x2="1023"
+          y2="768"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="237" y1="709" x2="242"
+          y2="709"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="373" y1="709" x2="378"
+          y2="709"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="509" y1="709" x2="514"
+          y2="709"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="645" y1="709" x2="650"
+          y2="709"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="782" y1="709" x2="787"
+          y2="709"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#ffffff;stroke-width:3" x1="240" y1="708" x2="240"
+          y2="710"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#ffffff;stroke-width:3" x1="376" y1="708" x2="376"
+          y2="710"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#ffffff;stroke-width:3" x1="512" y1="708" x2="512"
+          y2="710"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#ffffff;stroke-width:3" x1="648" y1="708" x2="648"
+          y2="710"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#ffffff;stroke-width:3" x1="785" y1="708" x2="785"
+          y2="710"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="1" y1="709" x2="3" y2="709"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="2" y1="708" x2="2" y2="710"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="1022" y1="709" x2="1024"
+          y2="709"/>
+    <line shape-rendering="geometricPrecision" style="stroke:#FFFFFF;stroke-width:1" x1="1023" y1="708" x2="1023"
+          y2="710"/>
+    <line style="stroke:#000000;stroke-width:1" x1="1" y1="1" x2="1024" y2="1"/>
+    <line style="stroke:#000000;stroke-width:1" x1="1" y1="768" x2="1024" y2="768"/>
+    <line style="stroke:#000000;stroke-width:1" x1="1" y1="1" x2="1" y2="768"/>
+    <line style="stroke:#000000;stroke-width:1" x1="1024" y1="1" x2="1024" y2="768"/>
+</svg>

@@ -1,0 +1,11 @@
+services:
+  svg-api:
+    image: minidfx/svg-api:0.11-ubuntu
+    platform: "linux/amd64"
+    ports:
+      - 80:4000/tcp
+    build:
+      context: .
+    environment:
+      - PORT=4000
+      - API_TOKEN=51FB02F7-E82F-4B70-937D-354E60D05600
